@@ -33,11 +33,6 @@ Initialise a `NotificationLoggingSetup` and provide a icon id for the notificati
             // optional, if you want to be able to switch through your groups in the notification
             .withFilters(LOG_GROUPS);
 
-### I want to know more
-
-Check out the other wiki pages:
-TODO
-
 ### To see an example, just check out the demo app:
 
 [Demoapp](https://github.com/MFlisar/Lumberjack/blob/master/demo/app/src/main/java/com/michaelflisar/lumberjack/demo/MainActivity.java)
