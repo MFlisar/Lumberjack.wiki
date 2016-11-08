@@ -11,7 +11,7 @@ Getting lumberjack to work is easy, following minimal setup is enough:
 
     L.setLogFormatter(new DefaultLogFormatter(5, true, true));
 
-    Timber.plant(new DebugTree(true));
+    Timber.plant(new ConsoleTree(true, true));
     Timber.plant(new FileLoggingTree(true, fileLoggingSetup ));
     Timber.plant(new NotificationLoggingTree(context, true, notificationLoggingSetup ));
 
@@ -20,8 +20,8 @@ Getting lumberjack to work is easy, following minimal setup is enough:
 * _Formatter_  
 The library comes with a default log formatter, which allows to define how the logs should be formatter. One formatter MUST be provided, an exception is thrown otherwise. The above formatter is set up in a way, that it will print arrays and collections in a pretty way and it will print the first 5 values of an array in new lines as well.
 
-* _DebugTree_  
-No setup needed! Just pass in a boolean `combineTags` which defines, if groups will be used for filtering only or if you want to print groups in addition to the calling class name as well.
+* _ConsoleTree_  
+No setup needed! Just pass in a boolean `combineTags`which defines, if groups will be used for filtering only or if you want to print groups in addition to the calling class name as well and the boolean `withLink`which defines if every log messages should have a clickable link appended which will directly open the corresponding line in the corresponding class if you click on it.
 
 * _FileLoggingTree_  
 Initialise a `FileLoggingSetup`, which will log to the apps cache directory. It creates a new file every day and keeps 7 days of log history.
