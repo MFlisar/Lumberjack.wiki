@@ -29,7 +29,7 @@ Initialise a `FileLoggingSetup`, which will log to the apps cache directory. It 
 * _NotificationLoggingTree_  
 Initialise a `NotificationLoggingSetup` and provide a icon id for the notification and add all groups that the notification should be able to switch through (optional).
 
-    NotificationLoggingSetup NOTIFICATION_LOG_SETUP = new NotificationLoggingSetup(iconId)
+        NotificationLoggingSetup NOTIFICATION_LOG_SETUP = new NotificationLoggingSetup(iconId)
             // optional, if you want to be able to switch through your groups in the notification
             .withFilters(LOG_GROUPS);
 
