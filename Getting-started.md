@@ -36,6 +36,9 @@ Initialise a `FileLoggingSetup`, which will log to the apps cache directory. It 
 * _NotificationLoggingTree_  
 Initialise a `NotificationLoggingSetup` and provide a icon id for the notification and add all groups that the notification should be able to switch through (optional). Setup builder with documentation: [NotificationLoggingSetup.java](https://github.com/MFlisar/Lumberjack/blob/master/library-notification/src/main/java/com/michaelflisar/lumberjack/NotificationLoggingSetup.java)
 
+* _OverlayLoggingTree_  
+Initialise a `OverlayLoggingSetup` and that's it. This logger needs a special permission, therefore, to avoid adding this permission in your release build, I've made a noop version for your release builds. Setup builder with documentation: [OverlayLoggingSetup.java](https://github.com/MFlisar/Lumberjack/blob/master/library-overlay/src/main/java/com/michaelflisar/lumberjack/OverlayLoggingSetup.java)
+
 ### To see an example, just check out the demo app:
 
 [Demoapp](https://github.com/MFlisar/Lumberjack/blob/master/demo/app/src/main/java/com/michaelflisar/lumberjack/demo/MainActivity.java)
