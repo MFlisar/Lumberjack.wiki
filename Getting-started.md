@@ -21,7 +21,7 @@ Getting lumberjack to work is easy, following minimal setup is enough:
 
 ### Setup explanation
 
-* _GENERAL_
+* _GENERAL_  
 All setup classes are build with a builder style, they offer methods of the type `builder.with...(...)` and they are all documented in code, so for optional setups, please refer to the documentation in code!
 
 * _Formatter_  
