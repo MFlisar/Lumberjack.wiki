@@ -33,6 +33,8 @@ No setup needed! Just pass in a boolean `combineTags`which defines, if groups wi
 * _FileLoggingTree_  
 Initialise a `FileLoggingSetup`, which will log to the apps cache directory. It creates a new file every day or after a log file has reached a predefined size and keeps a predefined number of log history files.
 
+Setup builder: https://github.com/MFlisar/Lumberjack/blob/master/library-filelogger/src/main/java/com/michaelflisar/lumberjack/FileLoggingSetup.java
+
 * _NotificationLoggingTree_  
 Initialise a `NotificationLoggingSetup` and provide a icon id for the notification and add all groups that the notification should be able to switch through (optional).
 
