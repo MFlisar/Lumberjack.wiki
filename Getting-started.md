@@ -31,14 +31,10 @@ The library comes with a default log formatter, which allows to define how the l
 No setup needed! Just pass in a boolean `combineTags`which defines, if groups will be used for filtering only or if you want to print groups in addition to the calling class name as well and the boolean `withLink`which defines if every log messages should have a clickable link appended which will directly open the corresponding line in the corresponding class if you click on it.
 
 * _FileLoggingTree_  
-Initialise a `FileLoggingSetup`, which will log to the apps cache directory. It creates a new file every day or after a log file has reached a predefined size and keeps a predefined number of log history files. Setup builder: [FileLoggingSetup.java](https://github.com/MFlisar/Lumberjack/blob/master/library-filelogger/src/main/java/com/michaelflisar/lumberjack/FileLoggingSetup.java)
+Initialise a `FileLoggingSetup`, which will log to the apps cache directory. It creates a new file every day or after a log file has reached a predefined size and keeps a predefined number of log history files. Setup builder with documentation: [FileLoggingSetup.java](https://github.com/MFlisar/Lumberjack/blob/master/library-filelogger/src/main/java/com/michaelflisar/lumberjack/FileLoggingSetup.java)
 
 * _NotificationLoggingTree_  
-Initialise a `NotificationLoggingSetup` and provide a icon id for the notification and add all groups that the notification should be able to switch through (optional).
-
-        NotificationLoggingSetup NOTIFICATION_LOG_SETUP = new NotificationLoggingSetup(iconId)
-            // optional, if you want to be able to switch through your groups in the notification
-            .withFilters(LOG_GROUPS);
+Initialise a `NotificationLoggingSetup` and provide a icon id for the notification and add all groups that the notification should be able to switch through (optional). Setup builder with documentation: [NotificationLoggingSetup.java](https://github.com/MFlisar/Lumberjack/blob/master/library-notification/src/main/java/com/michaelflisar/lumberjack/NotificationLoggingSetup.java)
 
 ### To see an example, just check out the demo app:
 
